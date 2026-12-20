@@ -48,15 +48,15 @@ CI runs these tests using a virtual display on Ubuntu. The original supplied pro
 
 ```mermaid
 flowchart TD
- A[Public Binance REST / WebSocket] --> B[Validation: timestamps, gaps, stale feeds]
- B --> C[Closed candle scanner and FER ranking]
- B --> D[Order book and trade flow]
- B --> E[Spot–Futures confirmation]
- D --> F[Finite-element research / micro forecasts]
- C --> G[Tkinter GUI and exports]
- E --> G
- F --> G
- G --> H[Paper simulation and diagnostics]
+    A[Public Binance REST / WebSocket] --> B[Validation: timestamps, gaps, stale feeds]
+    B --> C[Closed candle scanner and FER ranking]
+    B --> D[Order book and trade flow]
+    B --> E[Spot–Futures confirmation]
+    D --> F[Finite-element research / micro forecasts]
+    C --> G[Tkinter GUI and exports]
+    E --> G
+    F --> G
+    G --> H[Paper simulation and diagnostics]
 ```
 
 ## Verification boundaries
