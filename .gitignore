@@ -1,0 +1,32 @@
+# Python and local state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*secret*
+*token*
+# Logs, local model state and exported market data
+*.log
+logs/
+exports/
+data/
+*.csv
+!docs/examples/*.csv
+*.sqlite
+*.db
+*.dpapi
+*.jsonl
+# IDE and platform
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

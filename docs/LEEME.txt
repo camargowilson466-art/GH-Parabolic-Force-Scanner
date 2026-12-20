@@ -1,0 +1,26 @@
+EDICIÓN BINANCE REAL · SOLO LECTURA
+
+Abre el bot con INICIAR_GH_V10_FER.bat (o el lanzador DMI habitual).
+Pulsa EN VIVO en el Laboratorio para usar velas y ejecuciones públicas de
+Binance Futures USD-M de producción. El escáner, Libro en vivo y EF usan
+también fuentes públicas de producción. No se necesitan credenciales.
+El ticket Demo se retiró y el cliente Demo legado no puede acceder a la red.
+Simulación Real sigue calculando posiciones ficticias localmente. Los ZIP
+históricos que se abren manualmente conservan su propia procedencia.
+
+Las notas anteriores sobre tickets y credenciales describen ediciones previas.
+
+GH Fuerza Parabólica V10 FER
+Windows: doble clic en INICIAR_GH_V10_FER.bat
+Requiere Python 3.10+ e Internet; librería estándar.
+Solo lectura de Binance Futures USD-M. Sin claves API.
+Conserva las fases y el score V9. Agrega:
+FER 0-100; velocidad %/min; aceleración %/min²;
+eficiencia direccional 0..1; desequilibrio taker;
+clasificación rápida extrema/rápida/impulso/lenta;
+filtro FER, orden por FER/fuerza V9/velocidad y exportación CSV.
+Cada símbolo y temporalidad permanece en fila separada.
+FER es ranking heurístico, no probabilidad calibrada.
+Trabaja con velas cerradas: no detecta explosiones intravela.
+Taker imbalance no es OFI ni CVD.
+Validar en Binance y ajustar umbrales con observaciones reales.

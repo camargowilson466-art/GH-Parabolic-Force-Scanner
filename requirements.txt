@@ -1,0 +1,3 @@
+# Optional scientific dependencies for finite-element / numerical modules
+numpy>=1.26,<3
+scipy>=1.11,<2

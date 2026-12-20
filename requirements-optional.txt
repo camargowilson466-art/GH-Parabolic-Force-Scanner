@@ -1,0 +1,2 @@
+# Optional experimental LSTM module only; not required for the main scanner
+torch
